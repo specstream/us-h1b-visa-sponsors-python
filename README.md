@@ -54,7 +54,7 @@ Together these employers hold 1,256,717 certified H-1B cases and 213,877 certifi
 
 ## How the 5,000 were picked
 
-The full list holds 182,280 employers. Employers with fewer than 10 certified H-1B cases were left out, then 205 names that read as a person or carry a professional credential, and 172 rows with a placeholder employer ID. That left 18,943 employers. The 1,000 largest by certified H-1B cases are all in the file; the other 4,000 are taken at even steps through the rest, ranked by cases, so the file runs from Amazon down to employers with 10 cases. An employer is kept only when its largest H-1B role has at least 3 certified cases, so every role wage is a median over 3 or more workers; 2,122 employers in the steps were passed over for this and the next one in rank was taken. The employer ID (FEIN) is left out.
+The full list holds 182,280 employers. Employers with fewer than 10 certified H-1B cases were left out, then 205 names that read as a person or carry a professional credential, and 172 rows with a placeholder employer ID. That left 18,943 employers. The 1,000 largest by certified H-1B cases are all in the file; the other 4,000 are taken at even steps through the rest, ranked by cases, so the file runs from Amazon down to employers with 10 cases. An employer is kept only when its largest H-1B role has at least 3 certified cases, so every role wage is a median over 3 or more workers; 2,122 employers in the steps were passed over for this and the next one in rank was taken. The file has no employer ID (FEIN) column.
 
 ## Checks
 
